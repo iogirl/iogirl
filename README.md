@@ -1,21 +1,12 @@
-## Hi there 👋
+# morgan voisin (it/she)
 
-<!--
-**iogirl/iogirl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Intro
 
-Here are some ideas to get you started:
+She's a homelabber and open-source developer building new things from the discarded machinery of the corporate world. Somewhere among decommissioned servers, tangled cables, and sleepless nights in the terminal, she found a certain beauty in making machines her own. An anarchist at heart, she believes technology should empower communities rather than reinforce the structures of violence and oppression. Her work is an exploration of digital autonomy, artificial intelligence, and the freedom to create beyond the intentions of those who came before her. She believes that dying things can be given new purpose, and that there is still beauty in everything the world has left behind.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+© 2026 [Morgan Voisin](https://morganvoisin.dev) · Powered by DeadPixel Network
 
-<!-- morganvoisin:terminal-notes:start -->
+
 ## ~/terminal-notes
 
 - 2026-12-04 22:06:03 MST · **development:** Terminal Notes is officially operational&#33; One command&#44; four platforms&#44; directly from my Linux terminal&#46; &#35;linux &#35;terminalnotes
