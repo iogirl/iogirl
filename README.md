@@ -18,7 +18,9 @@ Here are some ideas to get you started:
 <!-- morganvoisin:terminal-notes:start -->
 ## ~/terminal-notes
 
+- 2026-12-04 22:06:03 MST · **development:** Terminal Notes is officially operational&#33; One command&#44; four platforms&#44; directly from my Linux terminal&#46; &#35;linux &#35;terminalnotes
 - 2026-12-04 21:43:47 MST · **development:** Terminal Notes is officially connected to my GitHub profile&#46; Another step toward managing my online presence directly from Linux&#46;
 
+<!-- morganvoisin:note:c39bb4209fd746eab70ff36a58973c0e eyJjYXRlZ29yeSI6ICJkZXZlbG9wbWVudCIsICJjcmVhdGVkIjogIjIwMjYtMTItMDVUMDU6MDY6MDMuNTgxMjQ0KzAwOjAwIiwgImlkIjogImMzOWJiNDIwOWZkNzQ2ZWFiNzBmZjM2YTU4OTczYzBlIiwgIm1lc3NhZ2UiOiAiVGVybWluYWwgTm90ZXMgaXMgb2ZmaWNpYWxseSBvcGVyYXRpb25hbCEgT25lIGNvbW1hbmQsIGZvdXIgcGxhdGZvcm1zLCBkaXJlY3RseSBmcm9tIG15IExpbnV4IHRlcm1pbmFsLiAjbGludXggI3Rlcm1pbmFsbm90ZXMifQ== -->
 <!-- morganvoisin:note:d8ad0b05bfe946238b5d5fbd09cc61fd eyJjYXRlZ29yeSI6ICJkZXZlbG9wbWVudCIsICJjcmVhdGVkIjogIjIwMjYtMTItMDVUMDQ6NDM6NDcuMDA4MzEyKzAwOjAwIiwgImlkIjogImQ4YWQwYjA1YmZlOTQ2MjM4YjVkNWZiZDA5Y2M2MWZkIiwgIm1lc3NhZ2UiOiAiVGVybWluYWwgTm90ZXMgaXMgb2ZmaWNpYWxseSBjb25uZWN0ZWQgdG8gbXkgR2l0SHViIHByb2ZpbGUuIEFub3RoZXIgc3RlcCB0b3dhcmQgbWFuYWdpbmcgbXkgb25saW5lIHByZXNlbmNlIGRpcmVjdGx5IGZyb20gTGludXguIn0= -->
 <!-- morganvoisin:terminal-notes:end -->
