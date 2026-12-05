@@ -6,7 +6,7 @@ She's a homelabber and open-source developer building new things from the discar
 
 © 2026 [Morgan Voisin](https://morganvoisin.dev) · Powered by DeadPixel Network
 
-
+<!-- morganvoisin:terminal-notes:start -->
 ## ~/terminal-notes
 
 - 2026-12-04 22:06:03 MST · **development:** Terminal Notes is officially operational&#33; One command&#44; four platforms&#44; directly from my Linux terminal&#46; &#35;linux &#35;terminalnotes
