@@ -4,11 +4,13 @@
 
 ### 2026-12
 
+- 2026-12-04 22:39:33 MST · **sleep:** I&#39;m terrible at going to sleep&#46; I&#39;ve been working on coding projects all day and think it&#39;s time&#46; Later all&#46; &#58;3
 - 2026-12-04 22:15:26 MST · **development:** Terminal Notes is officially operational&#33; One command&#44; four platforms&#44; directly from my Linux terminal&#46; &#35;linux &#35;terminalnotes
 - 2026-12-04 22:12:25 MST · **development:** Terminal Notes is officially operational&#33; One command&#44; four platforms&#44; directly from my Linux terminal&#46; &#35;linux &#35;terminalnotes
 - 2026-12-04 22:06:03 MST · **development:** Terminal Notes is officially operational&#33; One command&#44; four platforms&#44; directly from my Linux terminal&#46; &#35;linux &#35;terminalnotes
 - 2026-12-04 21:43:47 MST · **development:** Terminal Notes is officially connected to my GitHub profile&#46; Another step toward managing my online presence directly from Linux&#46;
 
+<!-- morganvoisin:note:cb3cd724e0c04f199720d13a1d47698e eyJjYXRlZ29yeSI6ICJzbGVlcCIsICJjcmVhdGVkIjogIjIwMjYtMTItMDVUMDU6Mzk6MzMuOTkyNzMxKzAwOjAwIiwgImlkIjogImNiM2NkNzI0ZTBjMDRmMTk5NzIwZDEzYTFkNDc2OThlIiwgIm1lc3NhZ2UiOiAiSSdtIHRlcnJpYmxlIGF0IGdvaW5nIHRvIHNsZWVwLiBJJ3ZlIGJlZW4gd29ya2luZyBvbiBjb2RpbmcgcHJvamVjdHMgYWxsIGRheSBhbmQgdGhpbmsgaXQncyB0aW1lLiBMYXRlciBhbGwuIDozIn0= -->
 <!-- morganvoisin:note:bb64c11d07d545239b063358b5a160d8 eyJjYXRlZ29yeSI6ICJkZXZlbG9wbWVudCIsICJjcmVhdGVkIjogIjIwMjYtMTItMDVUMDU6MTU6MjYuNjEyMTc3KzAwOjAwIiwgImlkIjogImJiNjRjMTFkMDdkNTQ1MjM5YjA2MzM1OGI1YTE2MGQ4IiwgIm1lc3NhZ2UiOiAiVGVybWluYWwgTm90ZXMgaXMgb2ZmaWNpYWxseSBvcGVyYXRpb25hbCEgT25lIGNvbW1hbmQsIGZvdXIgcGxhdGZvcm1zLCBkaXJlY3RseSBmcm9tIG15IExpbnV4IHRlcm1pbmFsLiAjbGludXggI3Rlcm1pbmFsbm90ZXMifQ== -->
 <!-- morganvoisin:note:170c1d4ff1774f228292b289988c1ec3 eyJjYXRlZ29yeSI6ICJkZXZlbG9wbWVudCIsICJjcmVhdGVkIjogIjIwMjYtMTItMDVUMDU6MTI6MjUuMzU0NDQyKzAwOjAwIiwgImlkIjogIjE3MGMxZDRmZjE3NzRmMjI4MjkyYjI4OTk4OGMxZWMzIiwgIm1lc3NhZ2UiOiAiVGVybWluYWwgTm90ZXMgaXMgb2ZmaWNpYWxseSBvcGVyYXRpb25hbCEgT25lIGNvbW1hbmQsIGZvdXIgcGxhdGZvcm1zLCBkaXJlY3RseSBmcm9tIG15IExpbnV4IHRlcm1pbmFsLiAjbGludXggI3Rlcm1pbmFsbm90ZXMifQ== -->
 <!-- morganvoisin:note:c39bb4209fd746eab70ff36a58973c0e eyJjYXRlZ29yeSI6ICJkZXZlbG9wbWVudCIsICJjcmVhdGVkIjogIjIwMjYtMTItMDVUMDU6MDY6MDMuNTgxMjQ0KzAwOjAwIiwgImlkIjogImMzOWJiNDIwOWZkNzQ2ZWFiNzBmZjM2YTU4OTczYzBlIiwgIm1lc3NhZ2UiOiAiVGVybWluYWwgTm90ZXMgaXMgb2ZmaWNpYWxseSBvcGVyYXRpb25hbCEgT25lIGNvbW1hbmQsIGZvdXIgcGxhdGZvcm1zLCBkaXJlY3RseSBmcm9tIG15IExpbnV4IHRlcm1pbmFsLiAjbGludXggI3Rlcm1pbmFsbm90ZXMifQ== -->
