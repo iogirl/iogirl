@@ -4,6 +4,7 @@
 
 ### 2026-12
 
+- 2026-12-06 17:10:32 MST · **live&#45;presence:** vibing&#44; listening to Lucid by Gold Geisha on Spotify&#58; <https://open.spotify.com/track/4G42PA8QdXGUWSaZudmXap>
 - 2026-12-06 16:59:25 MST · **weather:** it snowed last night in &#35;Denver and it displeases me that it&#39;s winter&#46; &#35;sadface &#46;
 - 2026-12-06 16:54:54 MST · **live&#45;presence:** coding&#44; sharing playback
 - 2026-12-06 16:29:21 MST · **live&#45;presence:** vibing&#44; listening to Clear &#45; REZZ Remix by No Mana&#44; Zashanell&#44; Rezz on Spotify&#58; <https://open.spotify.com/track/3DAGtRkpVYAFibDQDAkVKH>
@@ -26,6 +27,7 @@
 - 2026-12-04 22:06:03 MST · **development:** Terminal Notes is officially operational&#33; One command&#44; four platforms&#44; directly from my Linux terminal&#46; &#35;linux &#35;terminalnotes
 - 2026-12-04 21:43:47 MST · **development:** Terminal Notes is officially connected to my GitHub profile&#46; Another step toward managing my online presence directly from Linux&#46;
 
+<!-- morganvoisin:note:93e3e05265ab4882a880181165746f22 eyJjYXRlZ29yeSI6ICJsaXZlLXByZXNlbmNlIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wN1QwMDoxMDozMiswMDowMCIsICJmb3JtYXQiOiAic2lnbmVkLXYzIiwgImlkIjogIjkzZTNlMDUyNjVhYjQ4ODJhODgwMTgxMTY1NzQ2ZjIyIiwgIm1lc3NhZ2UiOiAidmliaW5nLCBsaXN0ZW5pbmcgdG8gTHVjaWQgYnkgR29sZCBHZWlzaGEgb24gU3BvdGlmeTogaHR0cHM6Ly9vcGVuLnNwb3RpZnkuY29tL3RyYWNrLzRHNDJQQThRZFhHVVdTYVp1ZG1YYXAifQ== -->
 <!-- morganvoisin:note:b898143e456345b7a473b1554cd2cc60 eyJjYXRlZ29yeSI6ICJ3ZWF0aGVyIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wNlQyMzo1OToyNS4xNzIxNjcrMDA6MDAiLCAiZm9ybWF0IjogInNpZ25lZC12MyIsICJpZCI6ICJiODk4MTQzZTQ1NjM0NWI3YTQ3M2IxNTU0Y2QyY2M2MCIsICJtZXNzYWdlIjogIml0IHNub3dlZCBsYXN0IG5pZ2h0IGluICNEZW52ZXIgYW5kIGl0IGRpc3BsZWFzZXMgbWUgdGhhdCBpdCdzIHdpbnRlci4gI3NhZGZhY2UgLiJ9 -->
 <!-- morganvoisin:note:0212205fd526d413cae3694d1b9fa099 eyJjYXRlZ29yeSI6ICJsaXZlLXByZXNlbmNlIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wNlQyMzo1NDo1NCswMDowMCIsICJmb3JtYXQiOiAic2lnbmVkLXYzIiwgImlkIjogIjAyMTIyMDVmZDUyNmQ0MTNjYWUzNjk0ZDFiOWZhMDk5IiwgIm1lc3NhZ2UiOiAiY29kaW5nLCBzaGFyaW5nIHBsYXliYWNrIn0= -->
 <!-- morganvoisin:note:e75bafe7459cc1f6e0507502c34713ec eyJjYXRlZ29yeSI6ICJsaXZlLXByZXNlbmNlIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wNlQyMzoyOToyMSswMDowMCIsICJmb3JtYXQiOiAic2lnbmVkLXYzIiwgImlkIjogImU3NWJhZmU3NDU5Y2MxZjZlMDUwNzUwMmMzNDcxM2VjIiwgIm1lc3NhZ2UiOiAidmliaW5nLCBsaXN0ZW5pbmcgdG8gQ2xlYXIgLSBSRVpaIFJlbWl4IGJ5IE5vIE1hbmEsIFphc2hhbmVsbCwgUmV6eiBvbiBTcG90aWZ5OiBodHRwczovL29wZW4uc3BvdGlmeS5jb20vdHJhY2svM0RBR3RSa3BWWUFGaWJEUURBa1ZLSCJ9 -->
