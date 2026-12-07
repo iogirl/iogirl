@@ -11,6 +11,7 @@ She's a homelabber and open-source developer building new things from the discar
 
 [Status archives](status-archives.md)
 
+- 2026-12-07 02:19:42 MST · **development:** i&#39;m suspending website&#45;side article automation in favor of continued terminal&#45;notes as an independent&#44; open&#45;source TUI&#47;CLI platform&#46; i want less complexity&#44; better security&#44; and a tool everyone can use&#46; &#35;ScopeCreep &#35;dev &#35;PuppyGirlEngineering &#35;linux
 - 2026-12-06 23:40:13 MST · **live&#45;presence:** coding&#44; listening to Fleur à la Mort by HD&#45;4884&#44; Crywolf on Spotify&#58; <https://open.spotify.com/track/5uAc0z0pXnMLmPIaP9mfS4>
 - 2026-12-06 23:06:29 MST · **live&#45;presence:** work&#44; sharing playback
 - 2026-12-06 21:59:29 MST · **live&#45;presence:** offline
@@ -25,8 +26,8 @@ She's a homelabber and open-source developer building new things from the discar
 - 2026-12-06 17:10:32 MST · **live&#45;presence:** vibing&#44; listening to Lucid by Gold Geisha on Spotify&#58; <https://open.spotify.com/track/4G42PA8QdXGUWSaZudmXap>
 - 2026-12-06 16:59:25 MST · **weather:** it snowed last night in &#35;Denver and it displeases me that it&#39;s winter&#46; &#35;sadface &#46;
 - 2026-12-06 16:54:54 MST · **live&#45;presence:** coding&#44; sharing playback
-- 2026-12-06 16:29:21 MST · **live&#45;presence:** vibing&#44; listening to Clear &#45; REZZ Remix by No Mana&#44; Zashanell&#44; Rezz on Spotify&#58; <https://open.spotify.com/track/3DAGtRkpVYAFibDQDAkVKH>
 
+<!-- morganvoisin:note:140fa7766dcb478da115cbfa0dc9fd10 eyJjYXRlZ29yeSI6ICJkZXZlbG9wbWVudCIsICJjcmVhdGVkIjogIjIwMjYtMTItMDdUMDk6MTk6NDIuMTMwMzU3KzAwOjAwIiwgImZvcm1hdCI6ICJzaWduZWQtdjMiLCAiaWQiOiAiMTQwZmE3NzY2ZGNiNDc4ZGExMTVjYmZhMGRjOWZkMTAiLCAibWVzc2FnZSI6ICJpJ20gc3VzcGVuZGluZyB3ZWJzaXRlLXNpZGUgYXJ0aWNsZSBhdXRvbWF0aW9uIGluIGZhdm9yIG9mIGNvbnRpbnVlZCB0ZXJtaW5hbC1ub3RlcyBhcyBhbiBpbmRlcGVuZGVudCwgb3Blbi1zb3VyY2UgVFVJL0NMSSBwbGF0Zm9ybS4gaSB3YW50IGxlc3MgY29tcGxleGl0eSwgYmV0dGVyIHNlY3VyaXR5LCBhbmQgYSB0b29sIGV2ZXJ5b25lIGNhbiB1c2UuICNTY29wZUNyZWVwICNkZXYgI1B1cHB5R2lybEVuZ2luZWVyaW5nICNsaW51eCJ9 -->
 <!-- morganvoisin:note:87fdf5f84747260470998b6f023c0bde eyJjYXRlZ29yeSI6ICJsaXZlLXByZXNlbmNlIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wN1QwNjo0MDoxMyswMDowMCIsICJmb3JtYXQiOiAic2lnbmVkLXYzIiwgImlkIjogIjg3ZmRmNWY4NDc0NzI2MDQ3MDk5OGI2ZjAyM2MwYmRlIiwgIm1lc3NhZ2UiOiAiY29kaW5nLCBsaXN0ZW5pbmcgdG8gRmxldXIgXHUwMGUwIGxhIE1vcnQgYnkgSEQtNDg4NCwgQ3J5d29sZiBvbiBTcG90aWZ5OiBodHRwczovL29wZW4uc3BvdGlmeS5jb20vdHJhY2svNXVBYzB6MHBYbk1MbVBJYVA5bWZTNCJ9 -->
 <!-- morganvoisin:note:ac21d4fde6072b3faf372ca64f1017ef eyJjYXRlZ29yeSI6ICJsaXZlLXByZXNlbmNlIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wN1QwNjowNjoyOSswMDowMCIsICJmb3JtYXQiOiAic2lnbmVkLXYzIiwgImlkIjogImFjMjFkNGZkZTYwNzJiM2ZhZjM3MmNhNjRmMTAxN2VmIiwgIm1lc3NhZ2UiOiAid29yaywgc2hhcmluZyBwbGF5YmFjayJ9 -->
 <!-- morganvoisin:note:8ae77c3cfb73e9081e1fbb645eedc887 eyJjYXRlZ29yeSI6ICJsaXZlLXByZXNlbmNlIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wN1QwNDo1OToyOSswMDowMCIsICJmb3JtYXQiOiAic2lnbmVkLXYzIiwgImlkIjogIjhhZTc3YzNjZmI3M2U5MDgxZTFmYmI2NDVlZWRjODg3IiwgIm1lc3NhZ2UiOiAib2ZmbGluZSJ9 -->
@@ -41,5 +42,4 @@ She's a homelabber and open-source developer building new things from the discar
 <!-- morganvoisin:note:93e3e05265ab4882a880181165746f22 eyJjYXRlZ29yeSI6ICJsaXZlLXByZXNlbmNlIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wN1QwMDoxMDozMiswMDowMCIsICJmb3JtYXQiOiAic2lnbmVkLXYzIiwgImlkIjogIjkzZTNlMDUyNjVhYjQ4ODJhODgwMTgxMTY1NzQ2ZjIyIiwgIm1lc3NhZ2UiOiAidmliaW5nLCBsaXN0ZW5pbmcgdG8gTHVjaWQgYnkgR29sZCBHZWlzaGEgb24gU3BvdGlmeTogaHR0cHM6Ly9vcGVuLnNwb3RpZnkuY29tL3RyYWNrLzRHNDJQQThRZFhHVVdTYVp1ZG1YYXAifQ== -->
 <!-- morganvoisin:note:b898143e456345b7a473b1554cd2cc60 eyJjYXRlZ29yeSI6ICJ3ZWF0aGVyIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wNlQyMzo1OToyNS4xNzIxNjcrMDA6MDAiLCAiZm9ybWF0IjogInNpZ25lZC12MyIsICJpZCI6ICJiODk4MTQzZTQ1NjM0NWI3YTQ3M2IxNTU0Y2QyY2M2MCIsICJtZXNzYWdlIjogIml0IHNub3dlZCBsYXN0IG5pZ2h0IGluICNEZW52ZXIgYW5kIGl0IGRpc3BsZWFzZXMgbWUgdGhhdCBpdCdzIHdpbnRlci4gI3NhZGZhY2UgLiJ9 -->
 <!-- morganvoisin:note:0212205fd526d413cae3694d1b9fa099 eyJjYXRlZ29yeSI6ICJsaXZlLXByZXNlbmNlIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wNlQyMzo1NDo1NCswMDowMCIsICJmb3JtYXQiOiAic2lnbmVkLXYzIiwgImlkIjogIjAyMTIyMDVmZDUyNmQ0MTNjYWUzNjk0ZDFiOWZhMDk5IiwgIm1lc3NhZ2UiOiAiY29kaW5nLCBzaGFyaW5nIHBsYXliYWNrIn0= -->
-<!-- morganvoisin:note:e75bafe7459cc1f6e0507502c34713ec eyJjYXRlZ29yeSI6ICJsaXZlLXByZXNlbmNlIiwgImNyZWF0ZWQiOiAiMjAyNi0xMi0wNlQyMzoyOToyMSswMDowMCIsICJmb3JtYXQiOiAic2lnbmVkLXYzIiwgImlkIjogImU3NWJhZmU3NDU5Y2MxZjZlMDUwNzUwMmMzNDcxM2VjIiwgIm1lc3NhZ2UiOiAidmliaW5nLCBsaXN0ZW5pbmcgdG8gQ2xlYXIgLSBSRVpaIFJlbWl4IGJ5IE5vIE1hbmEsIFphc2hhbmVsbCwgUmV6eiBvbiBTcG90aWZ5OiBodHRwczovL29wZW4uc3BvdGlmeS5jb20vdHJhY2svM0RBR3RSa3BWWUFGaWJEUURBa1ZLSCJ9 -->
 <!-- morganvoisin:terminal-notes:end -->
