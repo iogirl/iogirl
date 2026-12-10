@@ -13,9 +13,6 @@ She's a homelabber and open-source developer building new things from the discar
 <!-- puppylink:start -->
 <!-- puppylink:journal-v1 W3siaWQiOiJlZmU0ZDc1NjhjZmYwN2FjOTc1NTAwMGE5MzFkYjNlNiIsImNyZWF0ZWQiOjE3OTY4NzQwNTYsInBvc2l0aW9uIjo0MiwiY2F0ZWdvcnkiOiJkZXZlbG9wbWVudCIsInRleHQiOiJhbGxyaWdodCAtIGRpc2NvcmQgYW5kIGdpdCBhcmUgZnVsbHkgaW50ZWdyYXRlZCBpbnRvIHRoZSBuZXcgcHVwcHlsaW5rIGFwcCAodGVybWluYWwtbm90ZXMgdjMpLiBuZXh0IHVwLCBmYiBhbmQgdGhyZWFkcyAoYmxlaCwgbWV0YSwgc29vbyBmdW4pIDozIiwic291cmNlIjoiYWZkNGE2OTM1NzUzOWM5MGE3NDAwMzMwMGE5NWFhYzA5ZWIxYTRkMDcwODhhMzk0N2U3MDJmN2YxZTliMjUzZiIsInJlY2FsbGVkIjpmYWxzZSwiZGlzcGxheV90aW1lc3RhbXAiOiIyMDI2LTEyLTA5IDIwOjQwIC0wNzowMCJ9LHsiaWQiOiJiNTNmNGVjYzE2YWY4MmJlMjU2NzM1YzBkODBhMGQ4NSIsImNyZWF0ZWQiOjE3OTY4NzMzOTcsInBvc2l0aW9uIjo0MSwiY2F0ZWdvcnkiOiJkZXZlbG9wbWVudCIsInRleHQiOiJQdXBweUxpbmsgaXMgb2ZmaWNpYWxseSB0YWtpbmcgb3ZlciBteSBHaXRIdWIgam91cm5hbC4gQSBmcmVzaCBzdGFydC4gOjMiLCJzb3VyY2UiOiI0YmQ0NzIwNmFjZDZjZjhlYjkyODQ2MGEyMDVlM2FmOWEyZWQ4NjE0NmNjYWJiYzc2Y2Q2ODM2MTIxNjBjMzIwIiwicmVjYWxsZWQiOmZhbHNlLCJkaXNwbGF5X3RpbWVzdGFtcCI6IjIwMjYtMTItMDkgMjA6MjkgLTA3OjAwIn1d -->
 
-### 2026-12-09 20:40 -07:00
-development: allright \- discord and git are fully integrated into the new puppylink app (terminal\-notes v3). next up, fb and threads (bleh, meta, sooo fun) :3
-
-### 2026-12-09 20:29 -07:00
-development: PuppyLink is officially taking over my GitHub journal. A fresh start. :3
+- 2026-12-09 20:40:56 MST · **development:** allright - discord and git are fully integrated into the new puppylink app (terminal-notes v3). next up, fb and threads (bleh, meta, sooo fun) :3
+- 2026-12-09 20:29:57 MST · **development:** PuppyLink is officially taking over my GitHub journal. A fresh start. :3
 <!-- puppylink:end -->
