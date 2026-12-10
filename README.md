@@ -11,5 +11,8 @@ She's a homelabber and open-source developer building new things from the discar
 [Status archives](status-archives.md)
 
 <!-- puppylink:start -->
-<!-- puppylink:journal-v1 W10= -->
+<!-- puppylink:journal-v1 W3siaWQiOiJiNTNmNGVjYzE2YWY4MmJlMjU2NzM1YzBkODBhMGQ4NSIsImNyZWF0ZWQiOjE3OTY4NzMzOTcsInBvc2l0aW9uIjo0MSwiY2F0ZWdvcnkiOiJkZXZlbG9wbWVudCIsInRleHQiOiJQdXBweUxpbmsgaXMgb2ZmaWNpYWxseSB0YWtpbmcgb3ZlciBteSBHaXRIdWIgam91cm5hbC4gQSBmcmVzaCBzdGFydC4gOjMiLCJzb3VyY2UiOiI0YmQ0NzIwNmFjZDZjZjhlYjkyODQ2MGEyMDVlM2FmOWEyZWQ4NjE0NmNjYWJiYzc2Y2Q2ODM2MTIxNjBjMzIwIiwicmVjYWxsZWQiOmZhbHNlLCJkaXNwbGF5X3RpbWVzdGFtcCI6IjIwMjYtMTItMDkgMjA6MjkgLTA3OjAwIn1d -->
+
+### 2026-12-09 20:29 -07:00
+development: PuppyLink is officially taking over my GitHub journal. A fresh start. :3
 <!-- puppylink:end -->
