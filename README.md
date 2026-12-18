@@ -6,7 +6,7 @@ She's a homelabber and open-source developer building new things from the discar
 
 © 2026 [Morgan Voisin](https://morganvoisin.dev) · Powered by DeadPixel Network
 
-## ~/puppylink
+## ~/updates
 
 [Status archives](status-archives.md)
 
